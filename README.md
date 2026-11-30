@@ -6,19 +6,19 @@ ULinkAD 聚合 SDK 的第三方 Mediation 适配器（二进制 xcframework 分�
 
 | 适配器 | CocoaPods | SPM 产品 | 依赖 |
 |---|---|---|---|
-| Mediatom | `ULinkMediatomAdapter` 1.0.2 | `ULinkMediatomAdapter` | ULinkAD 2.0.2、MediatomiOS |
-| TopOn(Taku) | `ULinkTakuAdapter` 1.0.1 | `ULinkTakuAdapter` | ULinkAD 2.0.2、AnyThinkiOS 6.5.84 |
+| Mediatom | `ULinkMediatomAdapter` 1.0.3 | `ULinkMediatomAdapter` | ULinkAD ~> 2.0.2、MediatomiOS |
+| TopOn(Taku) | `ULinkTakuAdapter` 1.0.2 | `ULinkTakuAdapter` | ULinkAD ~> 2.0.2、AnyThinkiOS 6.5.84 |
 
 > 适配器头文件已私有化：`ULinkXxxAdapter` 模块不暴露任何 Mediation SDK 头文件，SPM 下无需为适配器配置 Framework Search Paths。适配器实现类由 Mediation 平台在运行时按类名反射创建。
 
 ## CocoaPods 接入（推荐）
 
 ```ruby
-pod 'ULinkAD', '2.0.2'
+pod 'ULinkAD', '2.0.3'
 
 # 按需二选一或都接
-pod 'ULinkMediatomAdapter', '1.0.2'
-pod 'ULinkTakuAdapter', '1.0.1'
+pod 'ULinkMediatomAdapter', '1.0.3'
+pod 'ULinkTakuAdapter', '1.0.2'
 ```
 
 每个适配器会自动带上自己的 `ULinkAD` 与 Mediation SDK 依赖，`-ObjC` 也已通过 podspec 自动注入，无需任何额外配置。
@@ -26,7 +26,7 @@ pod 'ULinkTakuAdapter', '1.0.1'
 ## SPM 接入
 
 ```swift
-.package(url: "https://github.com/binhalomobi/ULinkAD-adapters-ios.git", from: "1.2.0")
+.package(url: "https://github.com/binhalomobi/ULinkAD-adapters-ios.git", from: "1.3.0")
 ```
 
 在 target 的 **Frameworks, Libraries, and Embedded Content** 中只添加你实际使用的那一个产品：`ULinkMediatomAdapter` 或 `ULinkTakuAdapter`。没添加的产品不会被链接，`ULinkAD` 会随任一产品自动引入，**无需**再单独添加。

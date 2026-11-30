@@ -22,7 +22,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ULinkMediatomAdapterBinary",
-            url: "https://github.com/binhalomobi/ULinkAD-adapters-ios/releases/download/1.2.0/ULinkMediatomAdapter-1.0.2.zip",
+            url: "https://github.com/binhalomobi/ULinkAD-adapters-ios/releases/download/1.3.0/ULinkMediatomAdapter-1.0.3.zip",
             checksum: "795e9ddd69aff3d21dbae0d355bf5ee5852e2902802b49a2a2d59e0d4b92be00"
         ),
         .target(
@@ -34,7 +34,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ULinkTakuAdapterBinary",
-            url: "https://github.com/binhalomobi/ULinkAD-adapters-ios/releases/download/1.2.0/ULinkTakuAdapter-1.0.1.zip",
+            url: "https://github.com/binhalomobi/ULinkAD-adapters-ios/releases/download/1.3.0/ULinkTakuAdapter-1.0.2.zip",
             checksum: "2a392ce9cea0cf1dd8f24aaf1952c61fa6c9d3e2f9a4fae191e7a73cc851a3d1"
         ),
         .target(
